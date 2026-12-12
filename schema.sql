@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS history (
+    id INTEGER PRIMARY KEY,
+    score REAL NOT NULL CHECK(score BETWEEN 0 AND 100),
+    matched TEXT NOT NULL,
+    missing TEXT NOT NULL,
+    created_at TEXT DEFAULT CURRENT_TIMESTAMP
+);
